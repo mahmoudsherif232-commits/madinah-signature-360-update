@@ -2291,7 +2291,8 @@
    "initiative": null,
    "date": null,
    "docs": [],
-   "visible": true
+   "visible": true,
+   "originalReport": true
   },
   {
    "id": "gatekeeper-emergency",
