@@ -1739,6 +1739,75 @@
  "works": [],
  "visits": [
   {
+   "id": "team-recognition",
+   "title": {
+    "ar": "تكريم الفريق مع المديرين التنفيذيين",
+    "en": "Team recognition with the executive directors"
+   },
+   "gallery": [
+    {
+     "src": "media/team-rec-1.webp",
+     "thumb": "media/team-rec-1.s.webp",
+     "w": 1600,
+     "h": 1064,
+     "id": "team-rec-1",
+     "alt": "صورة جماعية للفريق المكرَّم",
+     "altEn": "Group photo of the recognised team",
+     "kind": "field"
+    },
+    {
+     "src": "media/team-rec-2.webp",
+     "thumb": "media/team-rec-2.s.webp",
+     "w": 1280,
+     "h": 960,
+     "id": "team-rec-2",
+     "alt": "تسليم شهادة شكر وتقدير",
+     "altEn": "Presenting a certificate of appreciation",
+     "kind": "field"
+    },
+    {
+     "src": "media/team-rec-3.webp",
+     "thumb": "media/team-rec-3.s.webp",
+     "w": 1280,
+     "h": 720,
+     "id": "team-rec-3",
+     "alt": "تسليم شهادة شكر وتقدير",
+     "altEn": "Presenting a certificate of appreciation",
+     "kind": "field"
+    },
+    {
+     "src": "media/team-rec-4.webp",
+     "thumb": "media/team-rec-4.s.webp",
+     "w": 1280,
+     "h": 960,
+     "id": "team-rec-4",
+     "alt": "تسليم شهادة شكر وتقدير",
+     "altEn": "Presenting a certificate of appreciation",
+     "kind": "field"
+    },
+    {
+     "src": "media/team-rec-5.webp",
+     "thumb": "media/team-rec-5.s.webp",
+     "w": 1600,
+     "h": 1200,
+     "id": "team-rec-5",
+     "alt": "تسليم شهادة شكر وتقدير",
+     "altEn": "Presenting a certificate of appreciation",
+     "kind": "field"
+    },
+    {
+     "src": "media/team-rec-6.webp",
+     "thumb": "media/team-rec-6.s.webp",
+     "w": 2400,
+     "h": 1800,
+     "id": "team-rec-6",
+     "alt": "الفريق مع المديرين التنفيذيين",
+     "altEn": "The team with the executive directors",
+     "kind": "field"
+    }
+   ]
+  },
+  {
    "id": "award",
    "title": {
     "ar": "التكريم",
