@@ -52,7 +52,7 @@ export default function Home(){
       about={u(`${list.length} مبادرة ميدانية، من تأهيل الأثاث المدرسي وإعادة استخدام المكيفات إلى دورة البواب المدرسي والنظافة المستدامة وتحسين المظهر الخارجي.`,`${list.length} field initiatives, from furniture restoration and AC reuse to gatekeeper training, sustainable cleaning and grounds care.`)}
       cardClass="axis-box" cards={c.axes.flatMap(a=>{const g=a.id==='safety'?by('safety-awareness')?.gallery[0]:features.find(x=>x.axis===a.id)?.cover;const img=g??list.find(x=>x.axis===a.id)?.cover;return img?[{to:'#/initiatives?a='+a.id,title:u(a.ar,a.en),note:`${list.filter(x=>x.axis===a.id).length} ${u('مبادرات','initiatives')}`,img}]:[]})}/>
 
-    <Cine title={u('التكريم والإنجازات','Recognition and achievements')} bg={(c.visits.find(v=>v.id==='team-recognition')??c.visits[0]).gallery[0]}
+    <Cine title={u('التكريم والإنجازات','Recognition and achievements')} bg={c.visits.flatMap(v=>v.gallery).find(g=>g.id==='team-rec-6')??c.visits[0].gallery[0]}
       goal={u('إبراز التميز وتقدير فرق العمل.','Showcase excellence and recognise teams.')}
       ambition={u('ترسيخ التميز المؤسسي، إسهامًا في تحقيق رؤية المملكة 2030 ومحورها «وطن طموح».','Embed institutional excellence, contributing to Saudi Vision 2030, “An Ambitious Nation”.')}
       about={u('التكريم، وزيارة الرؤساء التنفيذيين، وزيارة وزير التعليم لمدينة طيبة التعليمية، والزيارات الميدانية لفريق إدارة المرافق.','Recognition, the chief executives’ visit, the Minister of Education’s visit, and facility team field visits.')}
