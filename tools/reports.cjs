@@ -104,7 +104,8 @@ const shell=(n,total,head,title,body,last)=>`<div class="page"><div class="hd"><
   const added=c.initiatives.map(x=>x.id).filter(id=>!ORIGINAL[id]&&!FIRST.includes(id))
   for(const id of [...FIRST,...added]){const i=c.initiatives.find(x=>x.id===id);if(!i)continue;num++;if(want(id))await flow(build(i,num),id)}
   for(const [id,n] of Object.entries(ORIGINAL)){const i=c.initiatives.find(x=>x.id===id);if(i&&only.includes(id))await flow(build(i,n),id)}
-  for(const w of c.workshops.filter(w=>w.visible))if(want('ws-'+w.id))await flow(event(w,true),'ws-'+w.id)
+  // الورش ذات التقرير الأصلي (originalReport) لا يعاد بناؤها بالقالب أبدًا
+  for(const w of c.workshops.filter(w=>w.visible&&!w.originalReport))if(want('ws-'+w.id))await flow(event(w,true),'ws-'+w.id)
   for(const v of c.visits.filter(v=>v.gallery.length))if(want('v-'+v.id))await flow(event(v,false),'v-'+v.id)
   await br.close()
 })()

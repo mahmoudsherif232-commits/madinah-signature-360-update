@@ -44,6 +44,8 @@ node tools/reports.cjs ws-<id>     # تقرير واحد
 node tools/reports.cjs             # كل التقارير المبنية بالقالب
 ```
 
+الورش التي فيها `"originalReport": true` تقريرها ملف أصلي من صاحب الطلب، ولا يبنيه القالب أبدًا.
+
 التقارير السبعة الأولى (safety-awareness, partnership, gatekeeper, furniture, ac-reuse, landscape, fragrance) أصلية بمحتوى أوسع من `content.json`. لا تُعد بناءها إلا بطلب صريح، لأن القالب سيستبدل محتواها.
 
 ## الاختبار قبل النشر

@@ -2294,6 +2294,328 @@
    "visible": true
   },
   {
+   "id": "gatekeeper-emergency",
+   "title": {
+    "ar": "التوعية الوقائية والتأهيل للاستجابة الأولية للطوارئ المدرسية",
+    "en": "Preventive awareness and first-response training for school emergencies"
+   },
+   "type": {
+    "ar": "دورة تدريبية",
+    "en": "Training course"
+   },
+   "audience": {
+    "ar": "البوابون",
+    "en": "School gatekeepers"
+   },
+   "summary": {
+    "ar": "دورة تدريبية للبوابين بعنوان «البواب خط الدفاع الأول»، لتأهيلهم للاستجابة الأولية لبلاغات الطوارئ في المدرسة. تناولت دور البواب في التعرف المبكر على المخاطر، وأنواع طفايات الحريق واستخداماتها، والتعامل مع احتجاز المصعد، والإجراءات عند سماع إنذار الحريق، مع تدريب عملي على الطفايات والإنذار اليدوي.",
+    "en": "A training course for school gatekeepers titled “The gatekeeper, the first line of defence”, preparing them to give the first response to emergencies at school. It covered the gatekeeper’s role in spotting risks early, types of fire extinguishers and their uses, handling a lift entrapment, and what to do when the fire alarm sounds, with hands-on practice on extinguishers and manual alarms."
+   },
+   "topics": [
+    {
+     "ar": "البواب خط الدفاع الأول: التعرف المبكر على المخاطر، ومراقبة المداخل والمخارج ومسارات الإخلاء، وحماية الطلاب وإبلاغ إدارة المدرسة فورًا",
+     "en": "The gatekeeper as the first line of defence: spotting risks early, watching entrances, exits and evacuation routes, protecting students and informing the school at once"
+    },
+    {
+     "ar": "أنواع طفايات الحريق واستخداماتها: البودرة الجافة وثاني أكسيد الكربون",
+     "en": "Types of fire extinguishers and their uses: dry powder and CO₂"
+    },
+    {
+     "ar": "التعامل مع احتجاز المصعد",
+     "en": "Handling a lift entrapment"
+    },
+    {
+     "ar": "الإجراءات عند سماع إنذار الحريق",
+     "en": "What to do when the fire alarm sounds"
+    },
+    {
+     "ar": "التدريب العملي على طفايات الحريق والإنذار اليدوي",
+     "en": "Hands-on practice with fire extinguishers and manual alarms"
+    }
+   ],
+   "outcomes": [
+    {
+     "ar": "التدخل في حدود التدريب والصلاحية فقط.",
+     "en": "Act only within your training and authority."
+    },
+    {
+     "ar": "عند احتجاز المصعد: التواصل مع المحتجز وتهدئته، وإبلاغ صيانة المصاعد فورًا، ويُمنع فتح الأبواب أو إخراج المحتجز بواسطة غير المختصين.",
+     "en": "In a lift entrapment: talk to and calm the person, report to lift maintenance at once; only specialists may open the doors or free them."
+    },
+    {
+     "ar": "عند وجود خطر حريق: الإخلاء وإبلاغ الدفاع المدني (911).",
+     "en": "If there is a fire risk: evacuate and call Civil Defence (911)."
+    },
+    {
+     "ar": "لا يُسكت الإنذار ولا تُعاد ضبط اللوحة إلا بعد التحقق وبواسطة شخص مخوّل.",
+     "en": "Do not silence the alarm or reset the panel until it is checked, and only by an authorised person."
+    },
+    {
+     "ar": "استخدام الطفاية: اسحب مسمار الأمان، ووجّه الفوهة إلى قاعدة اللهب، واضغط المقبض وحرّك الرش جانبيًا.",
+     "en": "Using an extinguisher: pull the pin, aim at the base of the flame, squeeze and sweep side to side."
+    }
+   ],
+   "cover": {
+    "src": "media/ws-gate-em-1.webp",
+    "thumb": "media/ws-gate-em-1.s.webp",
+    "w": 2400,
+    "h": 1597,
+    "id": "ws-gate-em-1",
+    "alt": "تقديم الدورة: البواب خط الدفاع الأول",
+    "altEn": "Presenting the course: the gatekeeper, the first line of defence",
+    "kind": "field"
+   },
+   "gallery": [
+    {
+     "src": "media/ws-gate-em-1.webp",
+     "thumb": "media/ws-gate-em-1.s.webp",
+     "w": 2400,
+     "h": 1597,
+     "id": "ws-gate-em-1",
+     "alt": "تقديم الدورة: البواب خط الدفاع الأول",
+     "altEn": "Presenting the course: the gatekeeper, the first line of defence",
+     "kind": "field"
+    },
+    {
+     "src": "media/ws-gate-em-2.webp",
+     "thumb": "media/ws-gate-em-2.s.webp",
+     "w": 2400,
+     "h": 1597,
+     "id": "ws-gate-em-2",
+     "alt": "جانب من الدورة التدريبية",
+     "altEn": "During the training course",
+     "kind": "field"
+    },
+    {
+     "src": "media/ws-gate-em-3.webp",
+     "thumb": "media/ws-gate-em-3.s.webp",
+     "w": 2400,
+     "h": 1597,
+     "id": "ws-gate-em-3",
+     "alt": "البوابون خلال الدورة التدريبية",
+     "altEn": "Gatekeepers during the course",
+     "kind": "field"
+    },
+    {
+     "src": "media/ws-gate-em-4.webp",
+     "thumb": "media/ws-gate-em-4.s.webp",
+     "w": 2400,
+     "h": 1597,
+     "id": "ws-gate-em-4",
+     "alt": "البوابون خلال الدورة التدريبية",
+     "altEn": "Gatekeepers during the course",
+     "kind": "field"
+    },
+    {
+     "src": "media/ws-gate-em-5.webp",
+     "thumb": "media/ws-gate-em-5.s.webp",
+     "w": 2400,
+     "h": 1597,
+     "id": "ws-gate-em-5",
+     "alt": "البوابون خلال الدورة التدريبية",
+     "altEn": "Gatekeepers during the course",
+     "kind": "field"
+    },
+    {
+     "src": "media/ws-gate-em-6.webp",
+     "thumb": "media/ws-gate-em-6.s.webp",
+     "w": 2400,
+     "h": 1597,
+     "id": "ws-gate-em-6",
+     "alt": "التدريب العملي على التعامل مع احتجاز المصعد",
+     "altEn": "Hands-on training: handling a lift entrapment",
+     "kind": "field"
+    },
+    {
+     "src": "media/ws-gate-em-7.webp",
+     "thumb": "media/ws-gate-em-7.s.webp",
+     "w": 2400,
+     "h": 1597,
+     "id": "ws-gate-em-7",
+     "alt": "جولة ميدانية تطبيقية داخل المدرسة",
+     "altEn": "A practical walk-through inside the school",
+     "kind": "field"
+    },
+    {
+     "src": "media/ws-gate-em-8.webp",
+     "thumb": "media/ws-gate-em-8.s.webp",
+     "w": 1920,
+     "h": 1080,
+     "id": "ws-gate-em-8",
+     "alt": "فريق التدريب الميداني",
+     "altEn": "The field training team",
+     "kind": "field"
+    },
+    {
+     "src": "media/ws-gate-em-9.webp",
+     "thumb": "media/ws-gate-em-9.s.webp",
+     "w": 2400,
+     "h": 1597,
+     "id": "ws-gate-em-9",
+     "alt": "صورة جماعية للمشاركين",
+     "altEn": "Group photo of the participants",
+     "kind": "field"
+    }
+   ],
+   "source": "عرض الدورة التدريبية «البواب خط الدفاع الأول»",
+   "initiative": null,
+   "date": null,
+   "docs": [],
+   "visible": true,
+   "originalReport": true
+  },
+  {
+   "id": "rain-readiness",
+   "title": {
+    "ar": "ورشة الجاهزية لموسم الأمطار – المدينة المنورة",
+    "en": "Rainy season readiness workshop – Madinah"
+   },
+   "type": {
+    "ar": "ورشة عمل",
+    "en": "Workshop"
+   },
+   "summary": {
+    "ar": "ورشة لعرض خطة الجاهزية الميدانية والاستجابة السريعة لموسم الأمطار في المباني المدرسية، كدليل تشغيلي متكامل يغطي التحقق من الجاهزية والوقاية وإدارة البلاغات والاستجابة والتعافي. تهدف الخطة إلى سلامة الأرواح، واستمرارية التعليم، واستجابة منظمة، وتعافٍ آمن لا يُعاد فيه تشغيل المرافق المتضررة قبل الفحص والتصريح.",
+    "en": "A workshop presenting the field readiness and rapid response plan for the rainy season in school buildings: an operating guide covering readiness checks, prevention, report management, response and recovery. The plan aims for safety of life, continuity of learning, an organised response, and a safe recovery in which damaged facilities are not reopened before inspection and clearance."
+   },
+   "topics": [
+    {
+     "ar": "الحوكمة وتوزيع الأدوار بين الجهة المالكة والاستشاري والمقاول وإدارة المدرسة وقائد الطوارئ",
+     "en": "Governance and roles of the owner, consultant, contractor, school and emergency lead"
+    },
+    {
+     "ar": "المرحلة الأولى: الاستعداد والفحص الوقائي للأسطح والمصارف والعزل والساحات والكهرباء والمظلات والخزانات",
+     "en": "Phase one: preparation and preventive checks of roofs, drains, waterproofing, yards, electrics, shades and tanks"
+    },
+    {
+     "ar": "تصنيف المخاطر وأولويات التدخل من حرج (P1) إلى منخفض (P4)",
+     "en": "Risk classification and response priorities from critical (P1) to low (P4)"
+    },
+    {
+     "ar": "المرحلة الثانية: الإجراءات أثناء هطول الأمطار وتسلسل البلاغ والتصعيد وسلامة الطلاب والإخلاء",
+     "en": "Phase two: actions during rainfall, report flow and escalation, student safety and evacuation"
+    },
+    {
+     "ar": "المرحلة الثالثة: التعافي بعد توقف المطر واشتراطات إعادة التشغيل الآمن",
+     "en": "Phase three: recovery after the rain and requirements for safe restart"
+    },
+    {
+     "ar": "مؤشرات الأداء وقائمة التحقق الميدانية وخطة التنفيذ والمتابعة",
+     "en": "Performance indicators, field checklist, and implementation and follow-up plan"
+    }
+   ],
+   "outcomes": [
+    {
+     "ar": "اعتماد هيكل قيادة الطوارئ وقائمة الاتصال الموحدة.",
+     "en": "Adopt the emergency command structure and a unified contact list."
+    },
+    {
+     "ar": "تحديد المدارس عالية الخطورة وتوجيه موارد إضافية إليها.",
+     "en": "Identify high-risk schools and direct extra resources to them."
+    },
+    {
+     "ar": "إلزام المقاول بتقديم إثبات جاهزية الفرق والمعدات والفحوص.",
+     "en": "Require the contractor to prove the readiness of teams, equipment and inspections."
+    },
+    {
+     "ar": "اعتماد نموذج تفتيش موحد وسجل بلاغات قابل للتتبع.",
+     "en": "Adopt a unified inspection form and a traceable report log."
+    },
+    {
+     "ar": "تنفيذ تمرين مكتبي قبل الموسم ومراجعة نتائج كل حالة مطرية.",
+     "en": "Run a tabletop exercise before the season and review every rain event."
+    }
+   ],
+   "cover": {
+    "src": "media/ws-rain-p01.webp",
+    "thumb": "media/ws-rain-p01.s.webp",
+    "w": 2000,
+    "h": 1125,
+    "id": "ws-rain-p01",
+    "alt": "خطة الجاهزية الميدانية والاستجابة السريعة لموسم الأمطار",
+    "altEn": "Field readiness and rapid response plan for the rainy season",
+    "kind": "slide"
+   },
+   "gallery": [
+    {
+     "src": "media/ws-rain-p01.webp",
+     "thumb": "media/ws-rain-p01.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-rain-p01",
+     "alt": "خطة الجاهزية الميدانية والاستجابة السريعة لموسم الأمطار",
+     "altEn": "Field readiness and rapid response plan for the rainy season",
+     "kind": "slide"
+    },
+    {
+     "src": "media/ws-rain-p04.webp",
+     "thumb": "media/ws-rain-p04.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-rain-p04",
+     "alt": "هيكل الخطة: ثلاث مراحل مترابطة",
+     "altEn": "Plan structure: three linked phases",
+     "kind": "slide"
+    },
+    {
+     "src": "media/ws-rain-p07.webp",
+     "thumb": "media/ws-rain-p07.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-rain-p07",
+     "alt": "الأسطح ومصارف الأمطار",
+     "altEn": "Roofs and rain drains",
+     "kind": "slide"
+    },
+    {
+     "src": "media/ws-rain-p10.webp",
+     "thumb": "media/ws-rain-p10.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-rain-p10",
+     "alt": "الأعمال الكهربائية أثناء موسم الأمطار",
+     "altEn": "Electrical works during the rainy season",
+     "kind": "slide"
+    },
+    {
+     "src": "media/ws-rain-p14.webp",
+     "thumb": "media/ws-rain-p14.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-rain-p14",
+     "alt": "تصنيف المخاطر وأولويات التدخل",
+     "altEn": "Risk classification and response priorities",
+     "kind": "slide"
+    },
+    {
+     "src": "media/ws-rain-p17.webp",
+     "thumb": "media/ws-rain-p17.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-rain-p17",
+     "alt": "تسلسل البلاغ والتصعيد",
+     "altEn": "Report flow and escalation",
+     "kind": "slide"
+    },
+    {
+     "src": "media/ws-rain-p21.webp",
+     "thumb": "media/ws-rain-p21.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-rain-p21",
+     "alt": "اشتراطات إعادة التشغيل الآمن",
+     "altEn": "Requirements for safe restart",
+     "kind": "slide"
+    }
+   ],
+   "source": "عرض ورشة الجاهزية لموسم الأمطار – المدينة المنورة",
+   "initiative": null,
+   "date": null,
+   "docs": [],
+   "visible": true,
+   "originalReport": true
+  },
+  {
    "id": "school-safety",
    "title": {
     "ar": "توعية الطلاب بالسلامة في المدرسة «خطوات آمنة»",
