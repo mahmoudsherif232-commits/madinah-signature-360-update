@@ -1741,8 +1741,8 @@
   {
    "id": "team-recognition",
    "title": {
-    "ar": "تكريم الفريق مع المديرين التنفيذيين",
-    "en": "Team recognition with the executive directors"
+    "ar": "تكريم الفريق بالمنطقة",
+    "en": "Team recognition in the region"
    },
    "gallery": [
     {
@@ -2226,26 +2226,16 @@
     }
    ],
    "cover": {
-    "src": "media/ws-reports-5.webp",
-    "thumb": "media/ws-reports-5.s.webp",
+    "src": "media/ws-reports-2.webp",
+    "thumb": "media/ws-reports-2.s.webp",
     "w": 2400,
-    "h": 1358,
-    "id": "ws-reports-5",
-    "alt": "تقديم جلسة رحلة البلاغات",
-    "altEn": "Presenting the report journey session",
+    "h": 1367,
+    "id": "ws-reports-2",
+    "alt": "كلمة مدير عام التعليم بمنطقة المدينة المنورة",
+    "altEn": "Address by the Director General of Education, Madinah Region",
     "kind": "field"
    },
    "gallery": [
-    {
-     "src": "media/ws-reports-1.webp",
-     "thumb": "media/ws-reports-1.s.webp",
-     "w": 2400,
-     "h": 1374,
-     "id": "ws-reports-1",
-     "alt": "حضور الجلسة من مديري ومديرات المدارس",
-     "altEn": "Attendees: school principals",
-     "kind": "field"
-    },
     {
      "src": "media/ws-reports-2.webp",
      "thumb": "media/ws-reports-2.s.webp",
@@ -2254,6 +2244,16 @@
      "id": "ws-reports-2",
      "alt": "كلمة مدير عام التعليم بمنطقة المدينة المنورة",
      "altEn": "Address by the Director General of Education, Madinah Region",
+     "kind": "field"
+    },
+    {
+     "src": "media/ws-reports-1.webp",
+     "thumb": "media/ws-reports-1.s.webp",
+     "w": 2400,
+     "h": 1374,
+     "id": "ws-reports-1",
+     "alt": "حضور الجلسة من مديري ومديرات المدارس",
+     "altEn": "Attendees: school principals",
      "kind": "field"
     },
     {

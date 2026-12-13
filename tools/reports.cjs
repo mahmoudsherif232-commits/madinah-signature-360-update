@@ -51,7 +51,7 @@ function event(w,isWs){
   const linked=w.initiative&&c.initiatives.find(x=>x.id===w.initiative)
   const head=isWs?'تقرير ورشة':'تقرير إنجاز'
   const meta=[['الجهة المشرفة','شركة تطوير للمباني (TBC)'],w.type&&['النوع',w.type.ar],w.date&&['التاريخ',month(w.date)],w.audience&&['الفئة المستهدفة',w.audience.ar],linked&&['المبادرة المرتبطة',linked.title.ar]].filter(Boolean)
-  const cover=coverPage(w.cover??w.slides?.[2]??w.gallery[0],[head,isWs?'ورش العمل والاجتماعات':'التكريم والزيارات'],w.title.ar,w.summary?.ar,meta)
+  const cover=coverPage(w.cover??w.slides?.[2]??w.gallery[0],[head,isWs?'ورش العمل والاجتماعات':'التكريم والإنجازات'],w.title.ar,w.summary?.ar,meta)
   const S=[];if(w.summary)S.push(sec(h2('الملخص التنفيذي')+`<p class="lead">${esc(w.summary.ar)}</p>`))
   const kpi=s=>`<div class="kpi"><b>${esc((s.prefix||'')+s.value+(s.suffix||''))}</b><span>${esc(s.label.ar)}</span></div>`
   for(let k=0;k<(w.stats?.length??0);k+=2)S.push(sec(`<div class="two">${w.stats.slice(k,k+2).map(kpi).join('')}</div>`))

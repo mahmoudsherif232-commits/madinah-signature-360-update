@@ -40,7 +40,7 @@ export default function App(){
     {draft&&!bare&&<div className="fixed bottom-3 inset-x-3 z-[1200] mx-auto w-fit rounded-full bg-sun px-5 py-2 text-sm font-bold text-night shadow-lg">معاينة مسودة — لم تُنشر <button className="ms-3 underline" onClick={()=>{localStorage.removeItem(DRAFT_KEY);location.reload()}}>إلغاء المعاينة</button></div>}
   </Ctx.Provider>
 }
-const LINKS:[string,string,string][]=[['/initiatives','المبادرات','Initiatives'],['/achievements','الإنجازات','Achievements'],['/workshops','ورش العمل','Workshops'],['/dashboard','المؤشرات','Impact'],['/map','الخريطة','Map'],['/journey','الرحلة','Journey'],['/library','المكتبة','Library'],['/assistant','البحث','Search']]
+const LINKS:[string,string,string][]=[['/initiatives','المبادرات','Initiatives'],['/achievements','الإنجازات','Achievements'],['/workshops','ورش العمل','Workshops'],['/map','الخريطة','Map'],['/library','المكتبة','Library'],['/assistant','البحث','Search']]
 function Nav({path}:{path:string}){
   const {u,lang,setLang}=useApp();const [open,setOpen]=useState(false),[solid,setSolid]=useState(false)
   useEffect(()=>{const f=()=>setSolid(window.scrollY>40);f();window.addEventListener('scroll',f,{passive:true});return()=>window.removeEventListener('scroll',f)},[])
