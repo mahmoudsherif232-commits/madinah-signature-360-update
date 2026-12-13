@@ -1,0 +1,820 @@
+{
+ "results": [
+  [
+   "PASS",
+   "desktop /: images",
+   ""
+  ],
+  [
+   "PASS",
+   "desktop /: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "desktop /initiatives: images",
+   ""
+  ],
+  [
+   "PASS",
+   "desktop /initiatives: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "desktop /i/partnership: images",
+   ""
+  ],
+  [
+   "PASS",
+   "desktop /i/partnership: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "desktop /i/desk-cleaning: images",
+   ""
+  ],
+  [
+   "PASS",
+   "desktop /i/desk-cleaning: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "desktop /i/furniture: images",
+   ""
+  ],
+  [
+   "PASS",
+   "desktop /i/furniture: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "desktop /i/ac-reuse: images",
+   ""
+  ],
+  [
+   "PASS",
+   "desktop /i/ac-reuse: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "desktop /i/landscape: images",
+   ""
+  ],
+  [
+   "PASS",
+   "desktop /i/landscape: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "desktop /i/fragrance: images",
+   ""
+  ],
+  [
+   "PASS",
+   "desktop /i/fragrance: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "desktop /i/gatekeeper: images",
+   ""
+  ],
+  [
+   "PASS",
+   "desktop /i/gatekeeper: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "desktop /i/safety-awareness: images",
+   ""
+  ],
+  [
+   "PASS",
+   "desktop /i/safety-awareness: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "desktop /i/bins: images",
+   ""
+  ],
+  [
+   "PASS",
+   "desktop /i/bins: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "desktop /i/accessible-alarm: images",
+   ""
+  ],
+  [
+   "PASS",
+   "desktop /i/accessible-alarm: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "desktop /i/subsidence: images",
+   ""
+  ],
+  [
+   "PASS",
+   "desktop /i/subsidence: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "desktop /i/expansion-joints: images",
+   ""
+  ],
+  [
+   "PASS",
+   "desktop /i/expansion-joints: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "desktop /achievements: images",
+   ""
+  ],
+  [
+   "PASS",
+   "desktop /achievements: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "desktop /workshops: images",
+   ""
+  ],
+  [
+   "PASS",
+   "desktop /workshops: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "desktop /dashboard: images",
+   ""
+  ],
+  [
+   "PASS",
+   "desktop /dashboard: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "desktop /map: images",
+   ""
+  ],
+  [
+   "PASS",
+   "desktop /map: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "desktop /journey: images",
+   ""
+  ],
+  [
+   "PASS",
+   "desktop /journey: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "desktop /library: images",
+   ""
+  ],
+  [
+   "PASS",
+   "desktop /library: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "desktop /assistant: images",
+   ""
+  ],
+  [
+   "PASS",
+   "desktop /assistant: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "desktop /present: images",
+   ""
+  ],
+  [
+   "PASS",
+   "desktop /present: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "desktop /studio: images",
+   ""
+  ],
+  [
+   "PASS",
+   "desktop /studio: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "mobile /: images",
+   ""
+  ],
+  [
+   "PASS",
+   "mobile /: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "mobile /initiatives: images",
+   ""
+  ],
+  [
+   "PASS",
+   "mobile /initiatives: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "mobile /i/partnership: images",
+   ""
+  ],
+  [
+   "PASS",
+   "mobile /i/partnership: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "mobile /i/desk-cleaning: images",
+   ""
+  ],
+  [
+   "PASS",
+   "mobile /i/desk-cleaning: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "mobile /i/furniture: images",
+   ""
+  ],
+  [
+   "PASS",
+   "mobile /i/furniture: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "mobile /i/ac-reuse: images",
+   ""
+  ],
+  [
+   "PASS",
+   "mobile /i/ac-reuse: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "mobile /i/landscape: images",
+   ""
+  ],
+  [
+   "PASS",
+   "mobile /i/landscape: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "mobile /i/fragrance: images",
+   ""
+  ],
+  [
+   "PASS",
+   "mobile /i/fragrance: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "mobile /i/gatekeeper: images",
+   ""
+  ],
+  [
+   "PASS",
+   "mobile /i/gatekeeper: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "mobile /i/safety-awareness: images",
+   ""
+  ],
+  [
+   "PASS",
+   "mobile /i/safety-awareness: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "mobile /i/bins: images",
+   ""
+  ],
+  [
+   "PASS",
+   "mobile /i/bins: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "mobile /i/accessible-alarm: images",
+   ""
+  ],
+  [
+   "PASS",
+   "mobile /i/accessible-alarm: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "mobile /i/subsidence: images",
+   ""
+  ],
+  [
+   "PASS",
+   "mobile /i/subsidence: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "mobile /i/expansion-joints: images",
+   ""
+  ],
+  [
+   "PASS",
+   "mobile /i/expansion-joints: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "mobile /achievements: images",
+   ""
+  ],
+  [
+   "PASS",
+   "mobile /achievements: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "mobile /workshops: images",
+   ""
+  ],
+  [
+   "PASS",
+   "mobile /workshops: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "mobile /dashboard: images",
+   ""
+  ],
+  [
+   "PASS",
+   "mobile /dashboard: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "mobile /map: images",
+   ""
+  ],
+  [
+   "PASS",
+   "mobile /map: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "mobile /journey: images",
+   ""
+  ],
+  [
+   "PASS",
+   "mobile /journey: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "mobile /library: images",
+   ""
+  ],
+  [
+   "PASS",
+   "mobile /library: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "mobile /assistant: images",
+   ""
+  ],
+  [
+   "PASS",
+   "mobile /assistant: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "mobile /present: images",
+   ""
+  ],
+  [
+   "PASS",
+   "mobile /present: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "mobile /studio: images",
+   ""
+  ],
+  [
+   "PASS",
+   "mobile /studio: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "ipad /: images",
+   ""
+  ],
+  [
+   "PASS",
+   "ipad /: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "ipad /i/furniture: images",
+   ""
+  ],
+  [
+   "PASS",
+   "ipad /i/furniture: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "ipad /dashboard: images",
+   ""
+  ],
+  [
+   "PASS",
+   "ipad /dashboard: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "ipad /present: images",
+   ""
+  ],
+  [
+   "PASS",
+   "ipad /present: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "hall /: images",
+   ""
+  ],
+  [
+   "PASS",
+   "hall /: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "hall /i/furniture: images",
+   ""
+  ],
+  [
+   "PASS",
+   "hall /i/furniture: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "hall /dashboard: images",
+   ""
+  ],
+  [
+   "PASS",
+   "hall /dashboard: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "hall /present: images",
+   ""
+  ],
+  [
+   "PASS",
+   "hall /present: no horizontal overflow",
+   "0"
+  ],
+  [
+   "PASS",
+   "entrance shows",
+   ""
+  ],
+  [
+   "PASS",
+   "entrance ends by itself",
+   ""
+  ],
+  [
+   "PASS",
+   "entrance not repeated in session",
+   ""
+  ],
+  [
+   "PASS",
+   "entrance skip",
+   ""
+  ],
+  [
+   "PASS",
+   "logo loaded",
+   ""
+  ],
+  [
+   "PASS",
+   "home: key figures",
+   ""
+  ],
+  [
+   "PASS",
+   "home: team stage full width",
+   ""
+  ],
+  [
+   "PASS",
+   "home: whole team photo fits the screen",
+   ""
+  ],
+  [
+   "PASS",
+   "home: sections share one layout",
+   ""
+  ],
+  [
+   "PASS",
+   "achievement box jumps to its section",
+   ""
+  ],
+  [
+   "PASS",
+   "home: team photo",
+   ""
+  ],
+  [
+   "PASS",
+   "home: four category boxes",
+   ""
+  ],
+  [
+   "PASS",
+   "home: no initiative list",
+   ""
+  ],
+  [
+   "PASS",
+   "category box opens filtered page",
+   ""
+  ],
+  [
+   "PASS",
+   "initiative search (ينبع)",
+   "3"
+  ],
+  [
+   "PASS",
+   "category filter",
+   ""
+  ],
+  [
+   "PASS",
+   "before/after slider",
+   ""
+  ],
+  [
+   "PASS",
+   "lightbox opens",
+   ""
+  ],
+  [
+   "PASS",
+   "lightbox keyboard",
+   ""
+  ],
+  [
+   "PASS",
+   "lightbox closes",
+   ""
+  ],
+  [
+   "PASS",
+   "next initiative",
+   "http://127.0.0.1:4173/#/i/ac-reuse"
+  ],
+  [
+   "PASS",
+   "search: safety",
+   ""
+  ],
+  [
+   "PASS",
+   "search: results",
+   ""
+  ],
+  [
+   "PASS",
+   "search: no invented answer",
+   ""
+  ],
+  [
+   "PASS",
+   "workshops listed",
+   ""
+  ],
+  [
+   "PASS",
+   "dashboard location filter",
+   ""
+  ],
+  [
+   "PASS",
+   "map markers",
+   ""
+  ],
+  [
+   "PASS",
+   "library documents",
+   ""
+  ],
+  [
+   "PASS",
+   "document preview",
+   ""
+  ],
+  [
+   "PASS",
+   "download docs/six.pdf",
+   ""
+  ],
+  [
+   "PASS",
+   "download docs/partnership.pdf",
+   ""
+  ],
+  [
+   "PASS",
+   "download docs/readiness.pdf",
+   ""
+  ],
+  [
+   "PASS",
+   "download docs/gatekeeper.pdf",
+   ""
+  ],
+  [
+   "PASS",
+   "download docs/joints.pdf",
+   ""
+  ],
+  [
+   "PASS",
+   "presentation next by keyboard",
+   ""
+  ],
+  [
+   "PASS",
+   "presentation previous",
+   ""
+  ],
+  [
+   "PASS",
+   "presentation auto-advance",
+   "2/76"
+  ],
+  [
+   "PASS",
+   "presentation pause",
+   ""
+  ],
+  [
+   "PASS",
+   "presentation last slide",
+   ""
+  ],
+  [
+   "PASS",
+   "presentation exit",
+   ""
+  ],
+  [
+   "PASS",
+   "studio export",
+   ""
+  ],
+  [
+   "PASS",
+   "studio preview",
+   ""
+  ],
+  [
+   "PASS",
+   "studio discard preview",
+   ""
+  ],
+  [
+   "PASS",
+   "colour toggle",
+   "rgb(4, 31, 28) -> rgb(12, 27, 56)"
+  ],
+  [
+   "PASS",
+   "colour choice remembered",
+   ""
+  ],
+  [
+   "PASS",
+   "back to green",
+   ""
+  ],
+  [
+   "PASS",
+   "English + LTR",
+   ""
+  ],
+  [
+   "PASS",
+   "home: Quba photo without words",
+   ""
+  ],
+  [
+   "PASS",
+   "home: goal with Vision 2030 inside each section text",
+   ""
+  ],
+  [
+   "PASS",
+   "footer rights",
+   ""
+  ],
+  [
+   "PASS",
+   "a report PDF for every item (29)",
+   ""
+  ],
+  [
+   "PASS",
+   "initiative report link",
+   ""
+  ],
+  [
+   "PASS",
+   "workshop report links",
+   ""
+  ],
+  [
+   "PASS",
+   "achievement report links",
+   ""
+  ],
+  [
+   "PASS",
+   "no contact data / internal doc in build",
+   ""
+  ]
+ ],
+ "problems": []
+}

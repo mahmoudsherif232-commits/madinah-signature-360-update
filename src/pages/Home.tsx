@@ -13,7 +13,6 @@ export default function Home(){
   const ws=(c.workshops??[]).filter(w=>w.visible&&w.gallery.length)
   const allWs=(c.workshops??[]).filter(w=>w.visible).length
   const picks=['gate-course','school-safety','partners','cleaning-training'].flatMap(id=>ws.filter(w=>w.id===id))
-  const stats=c.metrics.filter(m=>m.visible&&['buildings','gatekeepers','acInstalled','injuries'].includes(m.id))
   useEffect(()=>{
     if(reduced())return
     const ctx=gsap.context(()=>{
@@ -35,7 +34,7 @@ export default function Home(){
         <p className="rise display text-2xl text-gold md:text-3xl" style={{animationDelay:'.35s'}}>{t(s.subtitle)}</p>
         <h1 dir="ltr" className="rise my-2 text-[clamp(2.6rem,10vw,8.5rem)] leading-[.98] font-bold tracking-tight ltr:text-left rtl:text-right" style={{animationDelay:'.5s'}}>MADINAH<br/>SIGNATURE <span className="text-transparent [-webkit-text-stroke:1.5px_#e3c77f]">360</span></h1>
         <p className="rise max-w-xl text-lg md:text-2xl" style={{animationDelay:'.7s'}}>{t(s.tagline)}</p>
-        <dl className="key-figures rise mt-6 grid max-w-md grid-cols-3 gap-2" style={{animationDelay:'.8s'}}>{([[list.length,u('مبادرة','Initiatives'),'#/initiatives'],[allWs,u('ورش واجتماعات','Workshops'),'#/workshops'],[c.visits.length,u('تكريم وزيارات','Visits'),'#/achievements']] as [number,string,string][]).map(([n,label,to])=><a key={label} href={to} className="flex flex-col-reverse justify-end rounded-md border border-white/20 bg-night/50 p-2 text-center backdrop-blur"><dt className="text-[11px] leading-tight md:text-sm">{label}</dt><dd className="display m-0 text-3xl text-gold md:text-4xl">{n}</dd></a>)}</dl>
+        <dl className="key-figures rise mt-6 grid max-w-md grid-cols-3 gap-2" style={{animationDelay:'.8s'}}>{([[list.length,u('مبادرة','Initiatives'),'#/initiatives'],[allWs,u('ورشة واجتماع','Workshops'),'#/workshops'],[c.visits.length,u('تكريمات وزيارات','Visits'),'#/achievements']] as [number,string,string][]).map(([n,label,to])=><a key={label} href={to} className="flex flex-col-reverse justify-end rounded-md border border-white/20 bg-night/50 p-2 text-center backdrop-blur"><dt className="text-[11px] leading-tight md:text-sm">{label}</dt><dd className="display m-0 text-3xl text-gold md:text-4xl">{n}</dd></a>)}</dl>
         <div className="rise mt-7 flex flex-wrap gap-3" style={{animationDelay:'.85s'}}><a className="btn" href="#/initiatives">{u('استكشف المبادرات','Explore initiatives')}</a><a className="btn-ghost !min-h-[46px]" href="#/present">{u('ابدأ العرض التنفيذي','Start presentation')} ▷</a></div>
       </div></div>
       <span className="absolute bottom-3 end-4 text-xs text-white/60">{u(s.hero.alt,s.hero.altEn??'')} · Vebra, CC BY 3.0</span>
@@ -65,10 +64,6 @@ export default function Home(){
       about={u(`${WORKSHOP_PHRASE[0]} ${allWs} من الورش والدورات والاجتماعات.`,`${WORKSHOP_PHRASE[1]} ${allWs} workshops, courses and meetings.`)}
       date={u(WORKSHOP_START[0],WORKSHOP_START[1])}
       cards={picks.map(w=>({to:'#/workshops?w='+w.id,title:t(w.title),note:'',img:w.gallery[0]}))}/>
-
-    <Block goal={u(...GOALS.dashboard)} tone="dark" kicker={u('أرقام موثّقة','Documented figures')} title={u('المؤشرات','Impact figures')}
-      text={u('أبرز الأرقام الموثّقة من ملفات المبادرات، ولكل رقم مصدره في لوحة المؤشرات.','Key documented figures from the initiative files, each with its source on the dashboard.')}
-      photos={[]} boxes={stats.map(m=>({to:'#/dashboard',big:m.value.toLocaleString('en-US'),title:t(m.label),note:''}))}/>
 
     <section id="launch" className="home-launch relative flex min-h-[70svh] items-center overflow-hidden"><div className="absolute inset-0 overflow-hidden"><img src={'./'+s.closing.src} alt={u(s.closing.alt,s.closing.altEn??'')} loading="lazy" width={s.closing.w} height={s.closing.h} className="par h-[115%] w-full object-cover"/></div>
       <div className="launch-space wrap relative text-center">{s.launch&&<p className="display rounded-lg bg-night/70 p-6 text-2xl text-white md:text-4xl">{t(s.launch)}</p>}</div></section>
