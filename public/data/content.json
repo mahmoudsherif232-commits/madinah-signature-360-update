@@ -2017,6 +2017,214 @@
  ],
  "workshops": [
   {
+   "id": "reports-journey",
+   "title": {
+    "ar": "جلسة رحلة البلاغات: لقاء تعريفي مع مديري المدارس",
+    "en": "The report journey: an introductory meeting with school principals"
+   },
+   "type": {
+    "ar": "لقاء تعريفي",
+    "en": "Introductory meeting"
+   },
+   "audience": {
+    "ar": "مديرو ومديرات المدارس",
+    "en": "School principals"
+   },
+   "summary": {
+    "ar": "لقاء تعريفي مع مديري المدارس، قدّمه قسم جودة الخدمات المسندة للشركات بالإدارة العامة للتعليم بمنطقة المدينة المنورة مع شركة تطوير للمباني. عرّف بمهام القسم والشركة، وبالمطلوب من المدرسة في منصة الدعم الموحد، ومراحل رحلة البلاغ من رفعه حتى تقييمه وإغلاقه، مع أمثلة لتصنيف البلاغات ووصفها بشكل صحيح.",
+    "en": "An introductory meeting with school principals, delivered by the Outsourced Services Quality Section of the General Administration of Education in Madinah with Tatweer Buildings Company. It introduced the roles of the section and the company, what is expected from schools on the Unified Support Platform, and the stages of a report’s journey from submission to rating and closure, with examples of classifying and describing reports correctly."
+   },
+   "topics": [
+    {
+     "ar": "أدوار ومسؤوليات قسم جودة الخدمات: المتابعة والرقابة، والتحليل والقياس، والزيارات والتصعيد، والتوعية والتحسين",
+     "en": "Roles of the Service Quality Section: monitoring, analysis and measurement, visits and escalation, awareness and improvement"
+    },
+    {
+     "ar": "أدوار ومسؤوليات شركة تطوير للمباني ومقدّم الخدمة في معالجة البلاغات وحوكمتها",
+     "en": "Roles of Tatweer Buildings Company and the service provider in handling and governing reports"
+    },
+    {
+     "ar": "أدوار مدير المدرسة: رفع البلاغات ومتابعتها، والتحقق من المعالجة، وإعادة فتح التذكرة، وتقييم الخدمة",
+     "en": "The principal’s role: submitting and following up reports, verifying fixes, reopening tickets and rating the service"
+    },
+    {
+     "ar": "أطراف رحلة البلاغ ومراحلها",
+     "en": "Parties and stages of the report journey"
+    },
+    {
+     "ar": "أمثلة للبلاغات وكيفية التصنيف والتوصيف الصحيح",
+     "en": "Examples of reports and how to classify and describe them correctly"
+    },
+    {
+     "ar": "حدود المسؤوليات والتكامل بين الطرفين",
+     "en": "Boundaries of responsibility and integration between the two parties"
+    }
+   ],
+   "sections": [
+    {
+     "title": {
+      "ar": "مراحل رحلة البلاغ",
+      "en": "Stages of the report journey"
+     },
+     "items": [
+      {
+       "ar": "المستفيد يرفع البلاغ عبر منصة الدعم الموحد بوصف دقيق مع الصور، ويحفظ رقمه للمتابعة.",
+       "en": "The beneficiary submits the report on the Unified Support Platform with an accurate description and photos, and keeps its number."
+      },
+      {
+       "ar": "يُحال البلاغ آليًا عبر النظام إلى مقدّم الخدمة (المقاول) وشركة تطوير.",
+       "en": "The report is routed automatically to the service provider (contractor) and Tatweer."
+      },
+      {
+       "ar": "مقدّم الخدمة يباشر البلاغ وينفّذ المعالجة ضمن مدة اتفاقية مستوى الخدمة، ويوثّقها بالصور ويغلق البلاغ.",
+       "en": "The service provider handles the report within the service level agreement, documents the fix with photos and closes it."
+      },
+      {
+       "ar": "فريق الإشراف من ممثلي شركة تطوير يزور المدارس ويتحقق من جودة التنفيذ وسلامة المبنى.",
+       "en": "Tatweer’s supervision team visits schools and verifies the quality of work and building safety."
+      },
+      {
+       "ar": "فريق الجودة يزور المدارس ويتحقق من جودة التنفيذ ورضا المدرسة، ويرفع الملاحظات لتحسين الخدمة.",
+       "en": "The quality team visits schools, verifies the work and school satisfaction, and raises notes to improve the service."
+      },
+      {
+       "ar": "المستفيد يقيّم الخدمة عبر استبيان الرضا، ويعيد فتح البلاغ إذا لم تُحل المشكلة.",
+       "en": "The beneficiary rates the service in a satisfaction survey and reopens the report if the problem is not solved."
+      },
+      {
+       "ar": "فريق رضا وتجربة المستفيد يدرس الشكاوى والتقييمات المنخفضة ويقترح التحسينات.",
+       "en": "The beneficiary experience team studies complaints and low ratings and proposes improvements."
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "أمثلة لأعمال خارج نطاق العقد",
+      "en": "Examples of work outside the contract scope"
+     },
+     "items": [
+      {
+       "ar": "إنشاء مظلات",
+       "en": "Building shades"
+      },
+      {
+       "ar": "إنشاء ملاعب وصالات رياضية",
+       "en": "Building sports fields and halls"
+      },
+      {
+       "ar": "ترميم شامل للمبنى",
+       "en": "Full building renovation"
+      },
+      {
+       "ar": "إنشاء فصول إضافية",
+       "en": "Building extra classrooms"
+      },
+      {
+       "ar": "توريد لوحات مدرسية",
+       "en": "Supplying school signs"
+      },
+      {
+       "ar": "توريد واستحداث كاميرات مراقبة",
+       "en": "Supplying and adding surveillance cameras"
+      }
+     ]
+    }
+   ],
+   "outcomes": [
+    {
+     "ar": "صنّف بدقة: اختر التصنيف الرئيسي والفرعي المطابق للمشكلة.",
+     "en": "Classify accurately: choose the main and sub-category that match the problem."
+    },
+    {
+     "ar": "اجمع الملاحظات ذات الصلة في بلاغ واحد شامل مع تحديد موقع الملاحظة.",
+     "en": "Group related notes in one comprehensive report and state where each note is."
+    },
+    {
+     "ar": "تابع باستمرار حالة البلاغ والحل المقدّم.",
+     "en": "Keep following the report status and the fix provided."
+    },
+    {
+     "ar": "تحقّق من التنفيذ، وأعد فتح البلاغ عند عدم اكتمال الخدمة.",
+     "en": "Verify the work, and reopen the report if the service is incomplete."
+    },
+    {
+     "ar": "قيّم بحيادية، فتقييمك يعكس مستوى أداء مقدّم الخدمة.",
+     "en": "Rate impartially: your rating reflects the provider’s performance."
+    },
+    {
+     "ar": "تجنّب الاستحداثات غير المعتمدة داخل المدرسة، فقد تُنشئ مخاطر جديدة على سلامة الطلاب ومنسوبي المدرسة.",
+     "en": "Avoid unapproved alterations in the school; they can create new risks for students and staff."
+    }
+   ],
+   "cover": {
+    "src": "media/ws-reports-5.webp",
+    "thumb": "media/ws-reports-5.s.webp",
+    "w": 2400,
+    "h": 1358,
+    "id": "ws-reports-5",
+    "alt": "تقديم جلسة رحلة البلاغات",
+    "altEn": "Presenting the report journey session",
+    "kind": "field"
+   },
+   "gallery": [
+    {
+     "src": "media/ws-reports-1.webp",
+     "thumb": "media/ws-reports-1.s.webp",
+     "w": 2400,
+     "h": 1374,
+     "id": "ws-reports-1",
+     "alt": "حضور الجلسة من مديري ومديرات المدارس",
+     "altEn": "Attendees: school principals",
+     "kind": "field"
+    },
+    {
+     "src": "media/ws-reports-2.webp",
+     "thumb": "media/ws-reports-2.s.webp",
+     "w": 2400,
+     "h": 1367,
+     "id": "ws-reports-2",
+     "alt": "كلمة مدير عام التعليم بمنطقة المدينة المنورة",
+     "altEn": "Address by the Director General of Education, Madinah Region",
+     "kind": "field"
+    },
+    {
+     "src": "media/ws-reports-3.webp",
+     "thumb": "media/ws-reports-3.s.webp",
+     "w": 2400,
+     "h": 1361,
+     "id": "ws-reports-3",
+     "alt": "جانب من الحضور",
+     "altEn": "Attendees during the session",
+     "kind": "field"
+    },
+    {
+     "src": "media/ws-reports-4.webp",
+     "thumb": "media/ws-reports-4.s.webp",
+     "w": 2400,
+     "h": 1356,
+     "id": "ws-reports-4",
+     "alt": "الحضور في افتتاح اللقاء",
+     "altEn": "Attendees at the opening",
+     "kind": "field"
+    },
+    {
+     "src": "media/ws-reports-5.webp",
+     "thumb": "media/ws-reports-5.s.webp",
+     "w": 2400,
+     "h": 1358,
+     "id": "ws-reports-5",
+     "alt": "تقديم جلسة رحلة البلاغات",
+     "altEn": "Presenting the report journey session",
+     "kind": "field"
+    }
+   ],
+   "source": "عرض جلسة رحلة البلاغات، 2026",
+   "initiative": null,
+   "date": null,
+   "docs": [],
+   "visible": true
+  },
+  {
    "id": "school-safety",
    "title": {
     "ar": "توعية الطلاب بالسلامة في المدرسة «خطوات آمنة»",
