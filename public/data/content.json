@@ -21,8 +21,8 @@
   "closing": {
    "src": "brand/quba.webp",
    "thumb": "brand/quba.webp",
-   "w": 915,
-   "h": 810,
+   "w": 2400,
+   "h": 1348,
    "alt": "مسجد قباء",
    "altEn": "Quba Mosque"
   },
@@ -2271,16 +2271,6 @@
      "id": "ws-gate-1",
      "alt": "ورشة عمل دورة البواب المدرسي",
      "altEn": "Gatekeeper course workshop",
-     "kind": "field"
-    },
-    {
-     "src": "media/ws-gate-2.webp",
-     "thumb": "media/ws-gate-2.s.webp",
-     "w": 1370,
-     "h": 1201,
-     "id": "ws-gate-2",
-     "alt": "جانب من جلسات الورشة",
-     "altEn": "A workshop session",
      "kind": "field"
     },
     {

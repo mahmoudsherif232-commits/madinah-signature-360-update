@@ -12,7 +12,7 @@ export default function Home(){
   const features=lead.length?lead:list.slice(0,4)
   const ws=(c.workshops??[]).filter(w=>w.visible&&w.gallery.length)
   const allWs=(c.workshops??[]).filter(w=>w.visible).length
-  const picks=['gate-course','school-safety','partners','cleaning-training'].flatMap(id=>ws.filter(w=>w.id===id))
+  const picks=['reports-journey','gate-course','school-safety','partners','cleaning-training'].flatMap(id=>ws.filter(w=>w.id===id))
   useEffect(()=>{
     if(reduced())return
     const ctx=gsap.context(()=>{
