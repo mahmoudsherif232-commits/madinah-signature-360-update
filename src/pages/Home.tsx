@@ -49,7 +49,7 @@ export default function Home(){
     <Cine title={u('المبادرات','Initiatives')} bg={by('landscape')!.cover} pos="object-[center_70%]"
       goal={u('توفير بيئة تعليمية آمنة ونظيفة ومستدامة في مدارس منطقة المدينة المنورة.','Safe, clean and sustainable learning environments in Madinah region schools.')}
       ambition={u('بيئة تعليمية رائدة تسهم في تحقيق رؤية المملكة 2030 ومحورها «مجتمع حيوي».','Leading learning environments contributing to Saudi Vision 2030, “A Vibrant Society”.')}
-      about={u(`${list.length} مبادرة ميدانية، من تأهيل الأثاث المدرسي وإعادة استخدام المكيفات إلى دورة البواب المدرسي والنظافة المستدامة وتحسين المظهر الخارجي.`,`${list.length} field initiatives, from furniture restoration and AC reuse to gatekeeper training, sustainable cleaning and grounds care.`)}
+      about={u(`${list.length} مبادرة ميدانية، من المكتبات المدرسية النموذجية وتأهيل الأثاث المدرسي وإعادة استخدام المكيفات إلى دورة البواب المدرسي والنظافة المستدامة وتحسين المظهر الخارجي.`,`${list.length} field initiatives, from model school libraries and furniture restoration and AC reuse to gatekeeper training, sustainable cleaning and grounds care.`)}
       cardClass="axis-box" cards={c.axes.flatMap(a=>{const g=a.id==='safety'?by('safety-awareness')?.gallery[0]:features.find(x=>x.axis===a.id)?.cover;const img=g??list.find(x=>x.axis===a.id)?.cover;return img?[{to:'#/initiatives?a='+a.id,title:u(a.ar,a.en),note:`${list.filter(x=>x.axis===a.id).length} ${u('مبادرات','initiatives')}`,img}]:[]})}/>
 
     <Cine title={u('التكريم والإنجازات','Recognition and achievements')} bg={c.visits.flatMap(v=>v.gallery).find(g=>g.id==='team-rec-6')??c.visits[0].gallery[0]}

@@ -29,6 +29,7 @@
   "presentation": {
    "seconds": 8,
    "ids": [
+    "libraries",
     "partnership",
     "desk-cleaning",
     "furniture",
@@ -67,6 +68,330 @@
   }
  ],
  "initiatives": [
+  {
+   "id": "libraries",
+   "axis": "environment",
+   "title": {
+    "ar": "المكتبة المدرسية النموذجية",
+    "en": "Model school libraries"
+   },
+   "summary": {
+    "ar": "تأهيل وتجهيز مكتبتين نموذجيتين في مدرستي عتاب بن أسيد وفاطمة الزهراء الابتدائيتين بالمدينة المنورة، تجمعان القراءة والتعلم الرقمي والعمل الجماعي في بيئة حديثة ومحفّزة.",
+    "en": "Fitting out two model libraries at Atab bin Usaid and Fatima Al-Zahra primary schools in Madinah, combining reading, digital learning and group work in a modern space."
+   },
+   "visible": true,
+   "present": true,
+   "cover": {
+    "src": "media/lib-render-1.webp",
+    "thumb": "media/lib-render-1.s.webp",
+    "w": 1280,
+    "h": 720,
+    "id": "lib-render-1",
+    "alt": "المكتبة المقترحة: ركن القراءة والأرفف",
+    "altEn": "Proposed library: reading corner and shelves",
+    "kind": "render"
+   },
+   "story": [
+    {
+     "ar": "مكتبة مدرسية حديثة تدعم التعلم التقليدي والرقمي، وتشجّع على القراءة والبحث والتعاون، وفق أحدث المعايير التربوية والتصميمية.",
+     "en": "A modern school library that supports traditional and digital learning and encourages reading, research and collaboration."
+    },
+    {
+     "ar": "خُصّص للمكتبة في كل مدرسة موقع مركزي بالدور الأرضي بمساحة 98 م²، يسهل الوصول إليه من جميع الفصول.",
+     "en": "Each library sits in a central 98 m² ground-floor space, easy to reach from every classroom."
+    },
+    {
+     "ar": "تشمل تجهيزات كل مكتبة: 12 جهاز حاسب بملحقاته، و12 م.ط من الأرفف، و6 مكاتب فردية، وطاولات سداسية (10 في عتاب بن أسيد و6 في فاطمة الزهراء)، مع 100 م² أرضيات و200 م² دهانات.",
+     "en": "Each library includes 12 computers, 12 m of shelving, 6 single desks and hexagonal tables (10 at Atab bin Usaid, 6 at Fatima Al-Zahra), plus 100 m² of flooring and 200 m² of paint."
+    }
+   ],
+   "solutions": [
+    {
+     "ar": "منطقة للقراءة الحرة والمطالعة",
+     "en": "Free reading area"
+    },
+    {
+     "ar": "مساحات للتعلم الجماعي بطاولات سداسية",
+     "en": "Group learning with hexagonal tables"
+    },
+    {
+     "ar": "محطات معلومات رقمية للبحث والمراجع",
+     "en": "Digital information stations"
+    },
+    {
+     "ar": "منطقة تعليمية مجهزة تقنياً لعرض المعلومات",
+     "en": "Tech-equipped teaching area"
+    },
+    {
+     "ar": "مساحة للإنتاج الإعلامي",
+     "en": "Media production space"
+    },
+    {
+     "ar": "مكتب للإعارة والإرجاع وأمين المكتبة",
+     "en": "Lending desk and librarian office"
+    }
+   ],
+   "goals": [
+    {
+     "ar": "بيئة تعليمية حديثة تدعم التعلم التقليدي والرقمي",
+     "en": "A modern space for traditional and digital learning"
+    },
+    {
+     "ar": "تشجيع القراءة والبحث والتعاون بين الطلاب",
+     "en": "Encourage reading, research and collaboration"
+    },
+    {
+     "ar": "الاستغلال الأمثل للمساحة مع سهولة الحركة والوصول للجميع",
+     "en": "Make the best use of space with easy access for all"
+    },
+    {
+     "ar": "الالتزام بمتطلبات السلامة ومعايير المرافق التعليمية",
+     "en": "Meet safety and educational facility standards"
+    }
+   ],
+   "steps": [
+    {
+     "ar": "تحديد موقع المكتبة في الدور الأرضي بكل مدرسة",
+     "en": "Select a ground-floor location in each school"
+    },
+    {
+     "ar": "إعداد التصميم الداخلي ومخططات الأرضيات والأسقف والواجهات",
+     "en": "Prepare the interior design and floor, ceiling and elevation plans"
+    },
+    {
+     "ar": "تحديد مواد التشطيب والأثاث والإضاءة والتكييف",
+     "en": "Specify finishes, furniture, lighting and HVAC"
+    },
+    {
+     "ar": "حصر الكميات لكل مدرسة",
+     "en": "Prepare bills of quantities for each school"
+    },
+    {
+     "ar": "الزيارة الميدانية للموقع مع فريق العمل",
+     "en": "Site visit with the project team"
+    },
+    {
+     "ar": "عزل موقع العمل وبدء أعمال التنفيذ",
+     "en": "Enclose the work area and start works"
+    }
+   ],
+   "status": {
+    "ar": "قيد التنفيذ",
+    "en": "In progress"
+   },
+   "location": "madinah",
+   "place": {
+    "ar": "المدينة المنورة — مدرستا عتاب بن أسيد وفاطمة الزهراء الابتدائيتان",
+    "en": "Madinah — Atab bin Usaid and Fatima Al-Zahra primary schools"
+   },
+   "partners": [
+    "شركة تطوير للمباني",
+    "المجال العربي",
+    "وزارة التعليم",
+    "وزارة الثقافة"
+   ],
+   "highlight": {
+    "value": 98,
+    "label": {
+     "ar": "م² مساحة كل مكتبة",
+     "en": "m² per library"
+    }
+   },
+   "gallery": [
+    {
+     "src": "media/lib-site-1.webp",
+     "thumb": "media/lib-site-1.s.webp",
+     "w": 1280,
+     "h": 709,
+     "id": "lib-site-1",
+     "alt": "الزيارة الميدانية لموقع المكتبة",
+     "altEn": "Site visit to the library room",
+     "kind": "field"
+    },
+    {
+     "src": "media/lib-site-2.webp",
+     "thumb": "media/lib-site-2.s.webp",
+     "w": 920,
+     "h": 690,
+     "id": "lib-site-2",
+     "alt": "مناقشة التصميم في الموقع",
+     "altEn": "Discussing the design on site",
+     "kind": "field"
+    },
+    {
+     "src": "media/lib-site-3.webp",
+     "thumb": "media/lib-site-3.s.webp",
+     "w": 960,
+     "h": 1280,
+     "id": "lib-site-3",
+     "alt": "عزل موقع العمل وبدء التنفيذ",
+     "altEn": "Work area enclosed, works under way",
+     "kind": "field"
+    },
+    {
+     "src": "media/lib-site-4.webp",
+     "thumb": "media/lib-site-4.s.webp",
+     "w": 960,
+     "h": 1280,
+     "id": "lib-site-4",
+     "alt": "موقع الأعمال داخل المدرسة",
+     "altEn": "Works area inside the school",
+     "kind": "field"
+    },
+    {
+     "src": "media/lib-render-2.webp",
+     "thumb": "media/lib-render-2.s.webp",
+     "w": 1280,
+     "h": 720,
+     "id": "lib-render-2",
+     "alt": "المكتبة المقترحة: منطقة التعلم الجماعي",
+     "altEn": "Proposed library: group learning area",
+     "kind": "render"
+    },
+    {
+     "src": "media/lib-render-3.webp",
+     "thumb": "media/lib-render-3.s.webp",
+     "w": 1280,
+     "h": 720,
+     "id": "lib-render-3",
+     "alt": "المكتبة المقترحة: الطاولات السداسية ومحطات الحاسب",
+     "altEn": "Proposed library: hexagonal tables and computer stations",
+     "kind": "render"
+    },
+    {
+     "src": "media/lib-render-4.webp",
+     "thumb": "media/lib-render-4.s.webp",
+     "w": 1280,
+     "h": 720,
+     "id": "lib-render-4",
+     "alt": "المكتبة المقترحة: مساحة التعلم والسبورة",
+     "altEn": "Proposed library: learning space and whiteboard",
+     "kind": "render"
+    },
+    {
+     "src": "media/lib-render-5.webp",
+     "thumb": "media/lib-render-5.s.webp",
+     "w": 1280,
+     "h": 720,
+     "id": "lib-render-5",
+     "alt": "المكتبة المقترحة: جلسة القراءة الدائرية",
+     "altEn": "Proposed library: circular reading seat",
+     "kind": "render"
+    },
+    {
+     "src": "media/lib-render-6.webp",
+     "thumb": "media/lib-render-6.s.webp",
+     "w": 1280,
+     "h": 720,
+     "id": "lib-render-6",
+     "alt": "المكتبة المقترحة: ركن الإعارة والقراءة الحرة",
+     "altEn": "Proposed library: lending desk and free reading",
+     "kind": "render"
+    },
+    {
+     "src": "media/lib-shot-1.webp",
+     "thumb": "media/lib-shot-1.s.webp",
+     "w": 800,
+     "h": 489,
+     "id": "lib-shot-1",
+     "alt": "تصور تصميمي مقترح للمكتبة",
+     "altEn": "Proposed library design view",
+     "kind": "render"
+    },
+    {
+     "src": "media/lib-shot-2.webp",
+     "thumb": "media/lib-shot-2.s.webp",
+     "w": 800,
+     "h": 489,
+     "id": "lib-shot-2",
+     "alt": "تصور تصميمي مقترح للمكتبة",
+     "altEn": "Proposed library design view",
+     "kind": "render"
+    },
+    {
+     "src": "media/lib-shot-3.webp",
+     "thumb": "media/lib-shot-3.s.webp",
+     "w": 800,
+     "h": 489,
+     "id": "lib-shot-3",
+     "alt": "تصور تصميمي مقترح للمكتبة",
+     "altEn": "Proposed library design view",
+     "kind": "render"
+    },
+    {
+     "src": "media/lib-shot-4.webp",
+     "thumb": "media/lib-shot-4.s.webp",
+     "w": 800,
+     "h": 489,
+     "id": "lib-shot-4",
+     "alt": "تصور تصميمي مقترح للمكتبة",
+     "altEn": "Proposed library design view",
+     "kind": "render"
+    },
+    {
+     "src": "media/lib-shot-5.webp",
+     "thumb": "media/lib-shot-5.s.webp",
+     "w": 800,
+     "h": 489,
+     "id": "lib-shot-5",
+     "alt": "تصور تصميمي مقترح للمكتبة",
+     "altEn": "Proposed library design view",
+     "kind": "render"
+    },
+    {
+     "src": "media/lib-shot-6.webp",
+     "thumb": "media/lib-shot-6.s.webp",
+     "w": 800,
+     "h": 489,
+     "id": "lib-shot-6",
+     "alt": "تصور تصميمي مقترح للمكتبة",
+     "altEn": "Proposed library design view",
+     "kind": "render"
+    },
+    {
+     "src": "media/lib-shot-7.webp",
+     "thumb": "media/lib-shot-7.s.webp",
+     "w": 800,
+     "h": 489,
+     "id": "lib-shot-7",
+     "alt": "تصور تصميمي مقترح للمكتبة",
+     "altEn": "Proposed library design view",
+     "kind": "render"
+    },
+    {
+     "src": "media/lib-shot-8.webp",
+     "thumb": "media/lib-shot-8.s.webp",
+     "w": 800,
+     "h": 489,
+     "id": "lib-shot-8",
+     "alt": "تصور تصميمي مقترح للمكتبة",
+     "altEn": "Proposed library design view",
+     "kind": "render"
+    },
+    {
+     "src": "media/lib-plan-atab.webp",
+     "thumb": "media/lib-plan-atab.s.webp",
+     "w": 799,
+     "h": 673,
+     "id": "lib-plan-atab",
+     "alt": "موقع المكتبة في الدور الأرضي — عتاب بن أسيد الابتدائية",
+     "altEn": "Library location, ground floor — Atab bin Usaid Primary",
+     "kind": "plan"
+    },
+    {
+     "src": "media/lib-plan-fatima.webp",
+     "thumb": "media/lib-plan-fatima.s.webp",
+     "w": 800,
+     "h": 733,
+     "id": "lib-plan-fatima",
+     "alt": "موقع المكتبة في الدور الأرضي — فاطمة الزهراء الابتدائية",
+     "altEn": "Library location, ground floor — Fatima Al-Zahra Primary",
+     "kind": "plan"
+    }
+   ],
+   "pairs": [],
+   "docs": []
+  },
   {
    "id": "partnership",
    "axis": "clean",

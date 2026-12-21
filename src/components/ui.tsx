@@ -22,7 +22,7 @@ export function Pic({img,className='',eager,full,sizes='100vw'}:{img:Img;classNa
     width={img.w} height={img.h} alt={alt(img)} loading={eager?'eager':'lazy'} decoding="async" className={className} onError={()=>setBad(true)}/>
 }
 export const Tag=({img}:{img:Img})=>{const {u}=useApp();const k=img.kind
-  return k==='illustrative'?<span className="tag">{u('صورة توضيحية — ليست ميدانية','Illustrative — not a field photo')}</span>:k==='product'?<span className="tag">{u('صورة المنتج','Product image')}</span>:k==='poster'?<span className="tag">{u('تعميم توعوي','Awareness poster')}</span>:k==='slide'?<span className="tag">{u('شريحة من المحاضرة','Lecture slide')}</span>:null}
+  return k==='illustrative'?<span className="tag">{u('صورة توضيحية — ليست ميدانية','Illustrative — not a field photo')}</span>:k==='product'?<span className="tag">{u('صورة المنتج','Product image')}</span>:k==='poster'?<span className="tag">{u('تعميم توعوي','Awareness poster')}</span>:k==='slide'?<span className="tag">{u('شريحة من المحاضرة','Lecture slide')}</span>:k==='render'?<span className="tag">{u('تصور تصميمي مقترح','Proposed design view')}</span>:k==='plan'?<span className="tag">{u('مخطط التصميم','Design plan')}</span>:null}
 
 export function Lightbox({images,index,onClose,onIndex}:{images:Img[];index:number;onClose:()=>void;onIndex:(n:number)=>void}){
   const {u,alt,lang}=useApp();const img=images[index];const [zoom,setZoom]=useState(false);const tx=useRef(0);const btn=useRef<HTMLButtonElement>(null)
