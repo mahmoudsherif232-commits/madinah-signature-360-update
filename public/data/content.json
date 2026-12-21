@@ -6210,6 +6210,620 @@
    "date": "2026-02-10",
    "docs": [],
    "visible": true
+  },
+  {
+   "id": "work-permits",
+   "title": {
+    "ar": "ورشة تصاريح العمل: التطبيق والمتابعة والتنسيق بين الأعمال",
+    "en": "Work permits workshop: application, follow-up and coordination of works"
+   },
+   "type": {
+    "ar": "ورشة عمل توعوية",
+    "en": "Awareness workshop"
+   },
+   "summary": {
+    "ar": "ورشة توعوية لمهندسي ومشرفي الاستشاري في مشروع التشغيل والصيانة لمدارس تطوير بمنطقة المدينة المنورة، رسّخت قاعدة «لا عمل حرج بدون تصريح». عرّفت بأنواع تصاريح العمل ومتى يلزم كل نوع، والأدوار والمسؤوليات، ومسار التصريح من الطلب إلى الإغلاق، والتنسيق بين الأعمال المتزامنة، وآلية تجهيز التصاريح مسبقًا لتنفيذ البلاغات الطارئة ضمن مهلة الساعتين دون تجاوز اشتراطات السلامة، مع دور الاستشاري الميداني ومستويات التصعيد.",
+    "en": "An awareness workshop for the consultant's engineers and supervisors on the Tatweer schools operation and maintenance project in Madinah, reinforcing the rule 'no critical work without a permit'. It covered permit types and when each is required, roles and responsibilities, the permit flow from request to close-out, coordination of simultaneous works, preparing permits in advance so emergency reports can be handled within the two-hour SLA without bypassing safety, and the consultant's field role and escalation levels."
+   },
+   "audience": {
+    "ar": "مهندسو ومشرفو الاستشاري",
+    "en": "Consultant engineers and supervisors"
+   },
+   "topics": [
+    {
+     "ar": "أنواع التصاريح السبعة ومتى يلزم كل نوع والاشتراط الحرج لكل منها",
+     "en": "The seven permit types, when each applies and its critical requirement"
+    },
+    {
+     "ar": "الأدوار والمسؤوليات: المقاول، ومسؤول الموقع، والاستشاري",
+     "en": "Roles: the contractor, the site owner and the consultant"
+    },
+    {
+     "ar": "مسار التصريح في ثماني خطوات من الطلب إلى الإغلاق والأرشفة",
+     "en": "The eight-step permit flow from request to close-out and filing"
+    },
+    {
+     "ar": "التصاريح في البلاغات الطارئة ضمن مهلة الساعتين (SLA)",
+     "en": "Permits for emergency reports within the two-hour SLA"
+    },
+    {
+     "ar": "التنسيق بين الأعمال التي تحتاج أكثر من تصريح في نفس الوقت",
+     "en": "Coordinating works that need several permits at once"
+    },
+    {
+     "ar": "دور الاستشاري في الميدان ومستويات التصعيد عند المخالفة",
+     "en": "The consultant's field role and escalation levels"
+    }
+   ],
+   "outcomes": [
+    {
+     "ar": "التصريح أداة تحكم قبل العمل، وليس ورقة تُعبّأ بعد بدئه.",
+     "en": "A permit is a control before work starts, not a form filled in afterwards."
+    },
+    {
+     "ar": "لكل مهندس ومشرف استشاري صلاحية إيقاف العمل غير الآمن.",
+     "en": "Every consultant engineer and supervisor has the authority to stop unsafe work."
+    },
+    {
+     "ar": "التنسيق المسبق يمنع تعارض الأعمال ويحمي الطلاب والكادر.",
+     "en": "Advance coordination prevents clashing works and protects students and staff."
+    },
+    {
+     "ar": "الحل في البلاغات الطارئة ليس تجاوز التصريح، بل تجهيزه قبل البلاغ.",
+     "en": "For emergency reports the answer is not skipping the permit but preparing it beforehand."
+    }
+   ],
+   "sections": [
+    {
+     "title": {
+      "ar": "أنواع التصاريح والاشتراط الحرج",
+      "en": "Permit types and critical requirements"
+     },
+     "items": [
+      {
+       "ar": "أعمال ساخنة (لحام، قطع، جلخ): مراقب حريق وطفاية مناسبة.",
+       "en": "Hot work (welding, cutting, grinding): fire watch and a suitable extinguisher."
+      },
+      {
+       "ar": "أعمال باردة خطرة بلا لهب: فحص الأدوات ومحاضرة توعية.",
+       "en": "Hazardous cold work: tool inspection and a toolbox talk."
+      },
+      {
+       "ar": "أماكن مغلقة (خزانات، غرف تفتيش، بيارات): قياس الغازات ومراقب خارجي.",
+       "en": "Confined spaces (tanks, manholes, pits): gas testing and an outside attendant."
+      },
+      {
+       "ar": "أعمال حفر في ساحات وأفنية المدارس: كشف الخدمات المدفونة وحواجز.",
+       "en": "Excavation in school yards: locating buried services and barriers."
+      },
+      {
+       "ar": "عمل على ارتفاع (سقالات، رافعات أشخاص، أسطح): فحص السقالة وحزام الأمان.",
+       "en": "Work at height (scaffolds, lifts, roofs): scaffold inspection and a harness."
+      },
+      {
+       "ar": "أعمال كهربائية: قاطع تسرب ومعايرة أجهزة الاختبار.",
+       "en": "Electrical work: an RCD and calibrated test equipment."
+      },
+      {
+       "ar": "عزل مصادر الطاقة (LOTO): قفل وبطاقة وموافقة الأقسام.",
+       "en": "Energy isolation (LOTO): lock, tag and departmental approval."
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "مسار التصريح من الطلب إلى الإغلاق",
+      "en": "Permit flow from request to close-out"
+     },
+     "items": [
+      {
+       "ar": "تحديد نوع العمل والتصاريح المطلوبة (المقاول).",
+       "en": "Identify the work and permits needed (contractor)."
+      },
+      {
+       "ar": "تعبئة التصريح والتحليل وإرفاق الشهادات (طالب التصريح).",
+       "en": "Complete the permit and analysis and attach certificates (applicant)."
+      },
+      {
+       "ar": "إشعار الاستشاري قبل التنفيذ بيوم عمل (المقاول).",
+       "en": "Notify the consultant one working day ahead (contractor)."
+      },
+      {
+       "ar": "موافقة مسؤول الموقع والتنسيق مع المدرسة.",
+       "en": "Site owner approval and coordination with the school."
+      },
+      {
+       "ar": "فحص الموقع والبنود والقياسات والعزل (سلامة المقاول والاستشاري).",
+       "en": "Inspect the site, items, measurements and isolation (contractor safety and consultant)."
+      },
+      {
+       "ar": "محاضرة توعية (TBT) وتعليق التصريح وبدء العمل (مشرف المقاول).",
+       "en": "Toolbox talk, post the permit and start work (contractor supervisor)."
+      },
+      {
+       "ar": "متابعة أثناء العمل والإيقاف عند المخالفة (الاستشاري).",
+       "en": "Monitor during work and stop on violation (consultant)."
+      },
+      {
+       "ar": "إغلاق التصريح وتوقيع الانتهاء والأرشفة (جميع الأطراف).",
+       "en": "Close the permit, sign off and file (all parties)."
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "البلاغات الطارئة ضمن مهلة الساعتين",
+      "en": "Emergency reports within the two-hour SLA"
+     },
+     "items": [
+      {
+       "ar": "تصاريح إطارية شهرية تُفتح بداية كل شهر لكل فريق ومنطقة، وتُفعَّل عند البلاغ بفحص الموقع وتوقيع البدء.",
+       "en": "Monthly framework permits opened per team and zone, activated on a report by a site check and start signature."
+      },
+      {
+       "ar": "حقيبة طوارئ جاهزة دائمًا مع كل فريق: أقفال وبطاقات، قاطع تسرب، طفاية، حواجز، جهاز غازات معاير، ومهمات الوقاية.",
+       "en": "A ready emergency kit with every team: locks and tags, RCD, extinguisher, barriers, a calibrated gas detector and PPE."
+      },
+      {
+       "ar": "تحليل مخاطر معتمد مسبقًا لأكثر البلاغات تكرارًا: تسريب المياه، والأعطال الكهربائية، والمضخات والخزانات، والأقفال والأبواب.",
+       "en": "Pre-approved risk analyses for the most frequent reports: water leaks, electrical faults, pumps and tanks, locks and doors."
+      },
+      {
+       "ar": "فريق مؤهل ومسؤول سلامة مناوب، وإشعار الاستشاري هاتفيًا عند البدء بدلًا من الإشعار المسبق بيوم.",
+       "en": "A trained team, an on-call safety officer, and a phone notice to the consultant at start instead of one day ahead."
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "دور الاستشاري في الميدان",
+      "en": "The consultant's field role"
+     },
+     "items": [
+      {
+       "ar": "اسأل أولًا: أين التصريح؟ في كل زيارة وقبل الاقتراب من أي عمل عالي الخطورة.",
+       "en": "Ask first: where is the permit? On every visit, before approaching high-risk work."
+      },
+      {
+       "ar": "طابق الورق مع الواقع: الموقع والتاريخ والوقت وعدد العمال والمعدات الفعلية.",
+       "en": "Match paper to reality: location, date, time, headcount and actual equipment."
+      },
+      {
+       "ar": "تحقق من المرفقات: شهادات المعايرة وقياسات الغازات وقائمة فحص السقالات.",
+       "en": "Check attachments: calibration certificates, gas readings and scaffold checklists."
+      },
+      {
+       "ar": "تأكد من الأشخاص الحرجين: مراقب الحريق، ومراقب المكان المغلق، والمشرف.",
+       "en": "Confirm critical people: fire watch, confined-space attendant and supervisor."
+      },
+      {
+       "ar": "أوقف العمل فورًا عند غياب التصريح أو انتهاء صلاحيته أو مخالفة أي بند فيه.",
+       "en": "Stop work at once if the permit is missing, expired or breached."
+      },
+      {
+       "ar": "وثّق وأبلغ مهندس السلامة في نفس اليوم بصورة وملاحظة مكتوبة.",
+       "en": "Document with a photo and written note and inform the safety engineer the same day."
+      }
+     ]
+    }
+   ],
+   "stats": [
+    {
+     "value": 7,
+     "label": {
+      "ar": "أنواع تصاريح العمل",
+      "en": "permit types"
+     }
+    },
+    {
+     "value": 8,
+     "label": {
+      "ar": "خطوات في مسار التصريح",
+      "en": "steps in the permit flow"
+     }
+    },
+    {
+     "value": 2,
+     "label": {
+      "ar": "مهلة البلاغ الطارئ",
+      "en": "emergency report SLA"
+     },
+     "suffix": " ساعة"
+    },
+    {
+     "value": 4,
+     "label": {
+      "ar": "مستويات التصعيد",
+      "en": "escalation levels"
+     }
+    }
+   ],
+   "gallery": [
+    {
+     "src": "media/ws-permits-p04.webp",
+     "thumb": "media/ws-permits-p04.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-permits-p04",
+     "alt": "أنواع التصاريح ومتى يلزم كل نوع",
+     "altEn": "Permit types and when each is required",
+     "kind": "slide"
+    },
+    {
+     "src": "media/ws-permits-p06.webp",
+     "thumb": "media/ws-permits-p06.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-permits-p06",
+     "alt": "مسار التصريح من الطلب إلى الإغلاق",
+     "altEn": "Permit flow from request to close-out",
+     "kind": "slide"
+    },
+    {
+     "src": "media/ws-permits-p07.webp",
+     "thumb": "media/ws-permits-p07.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-permits-p07",
+     "alt": "التصريح ضمن مهلة الساعتين للبلاغات الطارئة (SLA)",
+     "altEn": "Permits within the two-hour emergency SLA",
+     "kind": "slide"
+    },
+    {
+     "src": "media/ws-permits-p09.webp",
+     "thumb": "media/ws-permits-p09.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-permits-p09",
+     "alt": "دور الاستشاري في الميدان",
+     "altEn": "The consultant's role in the field",
+     "kind": "slide"
+    }
+   ],
+   "slides": [
+    {
+     "src": "media/ws-permits-p02.webp",
+     "thumb": "media/ws-permits-p02.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-permits-p02",
+     "alt": "أهداف الورشة",
+     "altEn": "Workshop objectives",
+     "kind": "slide"
+    },
+    {
+     "src": "media/ws-permits-p04.webp",
+     "thumb": "media/ws-permits-p04.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-permits-p04",
+     "alt": "أنواع التصاريح ومتى يلزم كل نوع",
+     "altEn": "Permit types and when each is required",
+     "kind": "slide"
+    },
+    {
+     "src": "media/ws-permits-p05.webp",
+     "thumb": "media/ws-permits-p05.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-permits-p05",
+     "alt": "الأدوار والمسؤوليات",
+     "altEn": "Roles and responsibilities",
+     "kind": "slide"
+    },
+    {
+     "src": "media/ws-permits-p06.webp",
+     "thumb": "media/ws-permits-p06.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-permits-p06",
+     "alt": "مسار التصريح من الطلب إلى الإغلاق",
+     "altEn": "Permit flow from request to close-out",
+     "kind": "slide"
+    },
+    {
+     "src": "media/ws-permits-p07.webp",
+     "thumb": "media/ws-permits-p07.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-permits-p07",
+     "alt": "التصريح ضمن مهلة الساعتين للبلاغات الطارئة (SLA)",
+     "altEn": "Permits within the two-hour emergency SLA",
+     "kind": "slide"
+    },
+    {
+     "src": "media/ws-permits-p08.webp",
+     "thumb": "media/ws-permits-p08.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-permits-p08",
+     "alt": "أعمال تحتاج أكثر من تصريح في نفس الوقت",
+     "altEn": "Work needing several permits at once",
+     "kind": "slide"
+    },
+    {
+     "src": "media/ws-permits-p09.webp",
+     "thumb": "media/ws-permits-p09.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-permits-p09",
+     "alt": "دور الاستشاري في الميدان",
+     "altEn": "The consultant's role in the field",
+     "kind": "slide"
+    },
+    {
+     "src": "media/ws-permits-p10.webp",
+     "thumb": "media/ws-permits-p10.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-permits-p10",
+     "alt": "مستويات التصعيد عند المخالفة",
+     "altEn": "Escalation levels for violations",
+     "kind": "slide"
+    },
+    {
+     "src": "media/ws-permits-p11.webp",
+     "thumb": "media/ws-permits-p11.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-permits-p11",
+     "alt": "الرسائل الأساسية",
+     "altEn": "Key messages",
+     "kind": "slide"
+    }
+   ],
+   "cover": {
+    "src": "media/ws-permits-p03.webp",
+    "thumb": "media/ws-permits-p03.s.webp",
+    "w": 2000,
+    "h": 1125,
+    "id": "ws-permits-p03",
+    "alt": "لا عمل حرج بدون تصريح",
+    "altEn": "No critical work without a permit",
+    "kind": "slide"
+   },
+   "source": "عرض ورشة تصاريح العمل، 22 أكتوبر 2026",
+   "initiative": null,
+   "date": "2026-10-22",
+   "docs": [],
+   "visible": true
+  },
+  {
+   "id": "weekly-safety-stats",
+   "title": {
+    "ar": "إحصائيات السلامة الأسبوعية وتحليل الحوادث والإجراءات التصحيحية",
+    "en": "Weekly safety statistics, incident analysis and corrective actions"
+   },
+   "type": {
+    "ar": "اجتماع الأمن والسلامة",
+    "en": "Safety meeting"
+   },
+   "summary": {
+    "ar": "اجتماع للسلامة والصحة المهنية استعرض إحصائيات السلامة الأسبوعية وتوزيعها على مناطق المدينة المنورة وينبع والمهد والعلا ونسب الاستجابة والمعالجة، وحلّل حوادث الأسبوع بأسبابها المباشرة والكامنة والجذرية، وتابع حالة تنفيذ الإجراءات التصحيحية والوقائية لكل حادث، مع خطوات التبليغ الفوري لمسؤول السلامة واعتماد عداد الساعات الآمنة في التقرير الأسبوعي.",
+    "en": "An occupational health and safety meeting that reviewed weekly safety statistics across Madinah, Yanbu, Al-Mahd and AlUla with response and resolution rates, analysed the week's incidents by immediate, underlying and root causes, and tracked the status of corrective and preventive actions for each, along with immediate-reporting steps and adding a safe-hours counter to the weekly report."
+   },
+   "audience": {
+    "ar": "فرق التشغيل والسلامة في المشروع",
+    "en": "Project operations and safety teams"
+   },
+   "topics": [
+    {
+     "ar": "ملخص بلاغات السلامة والحوادث والإصابات وتوزيعها على المناطق",
+     "en": "Safety reports, incidents and injuries by area"
+    },
+    {
+     "ar": "نسب الاستجابة والمعالجة",
+     "en": "Response and resolution rates"
+    },
+    {
+     "ar": "تحليل حوادث الأسبوع: الأسباب المباشرة والكامنة والجذرية",
+     "en": "The week's incidents: immediate, underlying and root causes"
+    },
+    {
+     "ar": "متابعة الإجراءات التصحيحية وحالة تنفيذها",
+     "en": "Tracking corrective actions and their status"
+    },
+    {
+     "ar": "التبليغ لمسؤول السلامة والإجراءات الأولية",
+     "en": "Reporting to the safety officer and first actions"
+    },
+    {
+     "ar": "الساعات الآمنة في المشروع وهدف صفر إصابات مضيّعة للوقت (LTI)",
+     "en": "Project safe hours and the zero lost-time injury (LTI) goal"
+    }
+   ],
+   "outcomes": [
+    {
+     "ar": "البلاغ المبكر يحمي من الإصابة التالية.",
+     "en": "Early reporting prevents the next injury."
+    },
+    {
+     "ar": "الإبلاغ عن أي إصابة مهما كانت بسيطة، وعن الحوادث الوشيكة والالتماسات والحرائق ومخاطر المبنى.",
+     "en": "Report every injury however minor, plus near misses, electrical faults, fires and building hazards."
+    },
+    {
+     "ar": "إدراج عداد الساعات الآمنة في التقرير الأسبوعي.",
+     "en": "Add a safe-hours counter to the weekly report."
+    },
+    {
+     "ar": "إضافة فحص أقفال أبواب دورات المياه إلى قائمة التفتيش الدوري.",
+     "en": "Add restroom door-lock checks to the routine inspection list."
+    },
+    {
+     "ar": "فحص منطقة اللعب قبل كل حصة تربية بدنية.",
+     "en": "Inspect play areas before every PE lesson."
+    }
+   ],
+   "sections": [
+    {
+     "title": {
+      "ar": "خطوات التبليغ والإجراءات الأولية",
+      "en": "Reporting steps and first actions"
+     },
+     "items": [
+      {
+       "ar": "أوقف النشاط وأمّن الموقع، وأبعد الطلاب والمنسوبين عن مصدر الخطر.",
+       "en": "Stop the activity, secure the site and move students and staff away."
+      },
+      {
+       "ar": "حيّد الخطر: فصل الكهرباء، وعزل المنطقة بشريط تحذيري، وإطفاء أولي إن كان آمنًا.",
+       "en": "Neutralise the hazard: cut power, tape off the area, first-aid firefighting if safe."
+      },
+      {
+       "ar": "الإسعاف الأولي، والاتصال بالهلال الأحمر 997 عند الحاجة.",
+       "en": "Give first aid and call the Red Crescent on 997 if needed."
+      },
+      {
+       "ar": "بلّغ مسؤول السلامة فورًا باتصال مباشر.",
+       "en": "Inform the safety officer at once by direct call."
+      },
+      {
+       "ar": "وثّق وحافظ على الموقع: صور قبل وبعد، وإفادات الشهود، وعدم إزالة الأدلة قبل المعاينة.",
+       "en": "Document and preserve the scene: photos, witness statements, no evidence removed before inspection."
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "حوادث الأسبوع والإجراءات التصحيحية",
+      "en": "The week's incidents and corrective actions"
+     },
+     "items": [
+      {
+       "ar": "إصابة طالب بالقدم بسبب حصى في الساحة الخارجية: أُزيلت الحصى والمخلفات، ويُفحص الملعب قبل كل حصة مع التأكيد على الحذاء الرياضي.",
+       "en": "A student's foot injury from gravel in the yard: gravel removed, and the play area is checked before each lesson with sports shoes required."
+      },
+      {
+       "ar": "احتجاز طالب مؤقتًا داخل دورة مياه بسبب تعطل القفل دون إصابات: أُصلح القفل، وأُضيف فحص الأقفال إلى التفتيش الدوري.",
+       "en": "A student briefly locked in a restroom by a faulty lock, no injuries: lock repaired and lock checks added to routine inspection."
+      },
+      {
+       "ar": "دخول متسلل إلى مدرسة خارج الدوام بعد تغطية الكاميرات: أُبلغت الجهات المختصة، ويُمنع ترك المقتنيات الثمينة في المكاتب بعد الدوام.",
+       "en": "An intruder entered a school after hours by covering cameras: authorities informed, and valuables are not to be left in offices after hours."
+      }
+     ]
+    }
+   ],
+   "stats": [
+    {
+     "value": 3,
+     "label": {
+      "ar": "بلاغات سلامة",
+      "en": "safety reports"
+     }
+    },
+    {
+     "value": 100,
+     "label": {
+      "ar": "نسبة الاستجابة والمعالجة",
+      "en": "response and resolution"
+     },
+     "suffix": "%"
+    },
+    {
+     "value": 7,
+     "label": {
+      "ar": "إجراءات تصحيحية ووقائية",
+      "en": "corrective and preventive actions"
+     }
+    },
+    {
+     "value": 0,
+     "label": {
+      "ar": "هدف الإصابات المضيّعة للوقت (LTI)",
+      "en": "LTI target"
+     }
+    }
+   ],
+   "gallery": [
+    {
+     "src": "media/ws-safety-stats-p03.webp",
+     "thumb": "media/ws-safety-stats-p03.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-safety-stats-p03",
+     "alt": "التبليغ لمسؤول السلامة والإجراءات الأولية",
+     "altEn": "Reporting to the safety officer and first actions",
+     "kind": "slide"
+    },
+    {
+     "src": "media/ws-safety-stats-p04.webp",
+     "thumb": "media/ws-safety-stats-p04.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-safety-stats-p04",
+     "alt": "الساعات الآمنة في المشروع",
+     "altEn": "Project safe hours",
+     "kind": "slide"
+    },
+    {
+     "src": "media/ws-safety-stats-p05.webp",
+     "thumb": "media/ws-safety-stats-p05.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-safety-stats-p05",
+     "alt": "إحصائيات السلامة وتوزيعها على المناطق",
+     "altEn": "Safety statistics by area",
+     "kind": "slide"
+    }
+   ],
+   "slides": [
+    {
+     "src": "media/ws-safety-stats-p02.webp",
+     "thumb": "media/ws-safety-stats-p02.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-safety-stats-p02",
+     "alt": "جدول أعمال الاجتماع",
+     "altEn": "Meeting agenda",
+     "kind": "slide"
+    },
+    {
+     "src": "media/ws-safety-stats-p03.webp",
+     "thumb": "media/ws-safety-stats-p03.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-safety-stats-p03",
+     "alt": "التبليغ لمسؤول السلامة والإجراءات الأولية",
+     "altEn": "Reporting to the safety officer and first actions",
+     "kind": "slide"
+    },
+    {
+     "src": "media/ws-safety-stats-p04.webp",
+     "thumb": "media/ws-safety-stats-p04.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-safety-stats-p04",
+     "alt": "الساعات الآمنة في المشروع",
+     "altEn": "Project safe hours",
+     "kind": "slide"
+    },
+    {
+     "src": "media/ws-safety-stats-p05.webp",
+     "thumb": "media/ws-safety-stats-p05.s.webp",
+     "w": 2000,
+     "h": 1125,
+     "id": "ws-safety-stats-p05",
+     "alt": "إحصائيات السلامة وتوزيعها على المناطق",
+     "altEn": "Safety statistics by area",
+     "kind": "slide"
+    }
+   ],
+   "cover": {
+    "src": "media/ws-safety-stats-p01.webp",
+    "thumb": "media/ws-safety-stats-p01.s.webp",
+    "w": 2000,
+    "h": 1125,
+    "id": "ws-safety-stats-p01",
+    "alt": "إحصائيات السلامة الأسبوعية وتحليل الحوادث والإجراءات التصحيحية",
+    "altEn": "Weekly safety statistics, incident analysis and corrective actions",
+    "kind": "slide"
+   },
+   "source": "عرض إحصائيات السلامة الأسبوعية وتحليل الحوادث، أكتوبر 2026",
+   "initiative": null,
+   "date": "2026-10",
+   "docs": [],
+   "visible": true
   }
  ],
  "metrics": [
