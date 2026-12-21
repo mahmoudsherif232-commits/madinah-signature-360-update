@@ -199,46 +199,6 @@
    },
    "gallery": [
     {
-     "src": "media/lib-site-1.webp",
-     "thumb": "media/lib-site-1.s.webp",
-     "w": 1280,
-     "h": 709,
-     "id": "lib-site-1",
-     "alt": "الزيارة الميدانية لموقع المكتبة",
-     "altEn": "Site visit to the library room",
-     "kind": "field"
-    },
-    {
-     "src": "media/lib-site-2.webp",
-     "thumb": "media/lib-site-2.s.webp",
-     "w": 920,
-     "h": 690,
-     "id": "lib-site-2",
-     "alt": "مناقشة التصميم في الموقع",
-     "altEn": "Discussing the design on site",
-     "kind": "field"
-    },
-    {
-     "src": "media/lib-site-3.webp",
-     "thumb": "media/lib-site-3.s.webp",
-     "w": 960,
-     "h": 1280,
-     "id": "lib-site-3",
-     "alt": "عزل موقع العمل وبدء التنفيذ",
-     "altEn": "Work area enclosed, works under way",
-     "kind": "field"
-    },
-    {
-     "src": "media/lib-site-4.webp",
-     "thumb": "media/lib-site-4.s.webp",
-     "w": 960,
-     "h": 1280,
-     "id": "lib-site-4",
-     "alt": "موقع الأعمال داخل المدرسة",
-     "altEn": "Works area inside the school",
-     "kind": "field"
-    },
-    {
      "src": "media/lib-render-2.webp",
      "thumb": "media/lib-render-2.s.webp",
      "w": 1280,
@@ -287,6 +247,36 @@
      "alt": "المكتبة المقترحة: ركن الإعارة والقراءة الحرة",
      "altEn": "Proposed library: lending desk and free reading",
      "kind": "render"
+    },
+    {
+     "src": "media/lib-site-1.webp",
+     "thumb": "media/lib-site-1.s.webp",
+     "w": 1280,
+     "h": 709,
+     "id": "lib-site-1",
+     "alt": "الزيارة الميدانية لموقع المكتبة",
+     "altEn": "Site visit to the library room",
+     "kind": "field"
+    },
+    {
+     "src": "media/lib-site-2.webp",
+     "thumb": "media/lib-site-2.s.webp",
+     "w": 920,
+     "h": 690,
+     "id": "lib-site-2",
+     "alt": "مناقشة التصميم في الموقع",
+     "altEn": "Discussing the design on site",
+     "kind": "field"
+    },
+    {
+     "src": "media/lib-site-4.webp",
+     "thumb": "media/lib-site-4.s.webp",
+     "w": 960,
+     "h": 1280,
+     "id": "lib-site-4",
+     "alt": "موقع الأعمال داخل المدرسة",
+     "altEn": "Works area inside the school",
+     "kind": "field"
     },
     {
      "src": "media/lib-shot-1.webp",
